@@ -1,4 +1,4 @@
-**# CSS**
+# **CSS**
 
 Cascading Style Sheets (CSS) is a style sheet language used for describing the presentation of a document written in a markup language such as HTML.
 
@@ -6,7 +6,7 @@ CSS helps Web developers create a uniform look across several pages of a Web sit
 
 While CSS is great for creating text styles, it is helpful for formatting other aspects of Web page layout as well. For example, CSS can be used to define the cell padding of table cells, the style, thickness, and color of a table's border, and the padding around images or other objects. CSS gives Web developers more exact control over how Web pages will look than HTML does. This is why most Web pages today incorporate cascading style sheets.
 
-**# CSS Examples**
+# **CSS Examples**
 
 background-color: to set background color<br>
 height: to adjust the high<br>
