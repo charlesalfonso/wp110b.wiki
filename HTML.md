@@ -19,4 +19,4 @@ HTML stands for Hyper Text Markup Language which is used for creating web pages 
 
 **{body}** : Text between body tag describes the body content of the page that is visible to the end user. This tag contains the main content of the HTML document.
 
-**{h1}** : Text between <h1> tag describes the first level heading of the webpage.
+**{h1}** : Text between {h1} tag describes the first level heading of the webpage.
