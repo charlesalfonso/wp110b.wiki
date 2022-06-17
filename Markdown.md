@@ -4,9 +4,9 @@ Markdown is a lightweight markup language for creating formatted text using a pl
 The initial description of Markdown contained ambiguities and raised unanswered questions, causing implementations to both intentionally and accidentally diverge from the original version. This was addressed in 2014, when long-standing Markdown contributors released CommonMark, an unambiguous specification and test suite for Markdown.
 
 # **Markdown Examples**
-Heading : Use '#' instead of {h1}
-Bold : Use '**' or '__' instead of {strong}
-Italic : Use '*' or '_' instead of {em}
+Heading : Use '#' instead of {h1}<br>
+Bold : Use '**' or '__' instead of {strong}<br>
+Italic : Use '*' or '_' instead of {em}<br>
 
 
 
